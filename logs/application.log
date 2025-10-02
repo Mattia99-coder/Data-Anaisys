@@ -1,0 +1,38 @@
+2025-09-15 13:07:28,496 - __main__ - INFO - Ambiente di lavoro configurato
+2025-09-15 13:07:34,495 - __main__ - INFO - Avvio Marketing Analytics v1.0.0
+2025-09-15 13:07:35,859 - root - ERROR - Errore critico nell'applicazione: cannot import name 'GUIInterface' from 'src.interfaces.gui_interface' (C:\Users\39328\OneDrive\Desktop\Jeparma\Repository\Data_Analysis\src\interfaces\gui_interface.py)
+2025-09-15 13:07:35,861 - root - ERROR - Traceback completo:
+Traceback (most recent call last):
+  File "C:\Users\39328\OneDrive\Desktop\Jeparma\Repository\Data_Analysis\main.py", line 126, in main
+    from src.interfaces.gui_interface import GUIInterface
+ImportError: cannot import name 'GUIInterface' from 'src.interfaces.gui_interface' (C:\Users\39328\OneDrive\Desktop\Jeparma\Repository\Data_Analysis\src\interfaces\gui_interface.py)
+
+2025-09-15 13:08:15,833 - __main__ - INFO - Ambiente di lavoro configurato
+2025-09-15 13:08:18,897 - __main__ - INFO - Avvio Marketing Analytics v1.0.0
+2025-09-15 13:08:19,594 - __main__ - INFO - Configuration Manager inizializzato
+2025-09-15 13:08:19,595 - root - ERROR - Errore critico nell'applicazione: DataController.__init__() takes 1 positional argument but 2 were given
+2025-09-15 13:08:19,596 - root - ERROR - Traceback completo:
+Traceback (most recent call last):
+  File "C:\Users\39328\OneDrive\Desktop\Jeparma\Repository\Data_Analysis\main.py", line 134, in main
+    data_controller = DataController(config_manager)
+TypeError: DataController.__init__() takes 1 positional argument but 2 were given
+
+2025-09-15 13:17:30,495 - __main__ - INFO - Ambiente di lavoro configurato
+2025-09-15 13:17:38,391 - __main__ - INFO - Avvio Marketing Analytics v1.0.0
+2025-09-15 13:17:39,565 - __main__ - INFO - Configuration Manager inizializzato
+2025-09-15 13:17:39,766 - src.controllers.data_controller - INFO - GA4 API configurata automaticamente
+2025-09-15 13:17:39,766 - src.controllers.data_controller - INFO - DataController inizializzato
+2025-09-15 13:17:39,766 - __main__ - INFO - Data Controller inizializzato
+2025-09-15 13:17:39,767 - __main__ - INFO - Avvio automatico interfaccia GUI
+2025-09-15 13:17:39,984 - src.controllers.data_controller - INFO - GA4 API configurata automaticamente
+2025-09-15 13:17:39,985 - src.controllers.data_controller - INFO - DataController inizializzato
+2025-09-15 13:17:39,985 - src.api.instagram_api - WARNING - Instagram access token non configurato
+2025-09-15 13:17:39,985 - src.api.linkedin_api - WARNING - LinkedIn access token non configurato
+2025-09-15 13:17:39,988 - src.api.google_analytics_api - INFO - Client Google Analytics inizializzato con credenziali: C:\Users\39328\OneDrive\Desktop\Jeparma\Repository\Data_Analysis\config/sinuous-moment-466119-g4-1548efb7b908.json
+2025-09-15 13:17:57,150 - src.data.google_analytics_data - INFO - Pulizia e normalizzazione dati Google Analytics...
+2025-09-15 13:17:57,175 - src.data.google_analytics_data - INFO - Dati puliti: 1433 righe mantenute
+2025-09-15 13:17:58,622 - src.data.google_analytics_data - INFO - Pulizia e normalizzazione dati Google Analytics...
+2025-09-15 13:17:58,634 - src.data.google_analytics_data - INFO - Dati puliti: 1433 righe mantenute
+2025-09-15 13:18:22,411 - src.api.instagram_api - WARNING - Instagram access token non configurato
+2025-09-15 13:18:22,411 - src.api.linkedin_api - WARNING - LinkedIn access token non configurato
+2025-09-15 13:18:22,414 - src.api.google_analytics_api - INFO - Client Google Analytics inizializzato con credenziali: C:\Users\39328\OneDrive\Desktop\Jeparma\Repository\Data_Analysis\config/sinuous-moment-466119-g4-1548efb7b908.json

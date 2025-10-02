@@ -1,0 +1,8 @@
+2025-07-20 22:28:39,618 - src.api.google_analytics_api - INFO - Client Google Analytics inizializzato con credenziali: c:\Users\39328\OneDrive\Desktop\Jeparma\Repository\Data_Analysis\config/sinuous-moment-466119-g4-1548efb7b908.json
+2025-07-20 22:28:39,939 - src.api.google_analytics_api - ERROR - Errore recupero dati Google Analytics: 400 start_date = 2015-07-23 must be greater than 2015-08-13 and less than 3000-01-01.
+2025-07-20 22:28:39,940 - src.api.instagram_api - WARNING - Instagram access token non configurato
+2025-07-20 22:28:39,940 - src.api.instagram_api - INFO - Recupero TUTTI i dati Instagram disponibili (3650 giorni)...
+2025-07-20 22:28:39,941 - src.api.instagram_api - WARNING - Instagram API non configurata - nessun dato reale disponibile
+2025-07-20 22:28:39,941 - src.api.linkedin_api - WARNING - LinkedIn access token non configurato
+2025-07-20 22:28:39,941 - src.api.linkedin_api - INFO - Recupero TUTTI i dati LinkedIn disponibili (3650 giorni)...
+2025-07-20 22:28:39,941 - src.api.linkedin_api - WARNING - LinkedIn API non configurata - nessun dato reale disponibile

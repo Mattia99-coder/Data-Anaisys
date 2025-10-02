@@ -1,0 +1,202 @@
+# Configurazione applicazione Marketing Analytics
+# File di configurazione in formato YAML
+
+# Configurazione generale
+app:
+  name: "Marketing Analytics"
+  version: "1.0.0"
+  description: "Applicazione per analisi e correlazione metriche di marketing"
+
+# Configurazione dati
+data:
+  # Formati supportati
+  supported_formats:
+    - csv
+    - xlsx
+  
+  # Encoding di default per file CSV
+  default_encoding: "utf-8"
+  
+  # Encodings alternativi da provare
+  fallback_encodings:
+    - "latin-1"
+    - "cp1252"
+    - "iso-8859-1"
+  
+  # Limite massimo righe per dataset (per performance)
+  max_rows: 100000
+  
+  # Periodo di aggregazione di default
+  default_aggregation: "D"  # D=giornaliero, W=settimanale, M=mensile
+
+# Configurazione analisi
+analysis:
+  # Soglie per correlazioni
+  correlation:
+    weak_threshold: 0.3
+    moderate_threshold: 0.5
+    strong_threshold: 0.7
+  
+  # Metodi di correlazione supportati
+  correlation_methods:
+    - "pearson"
+    - "spearman"
+    - "kendall"
+  
+  # Livello di significatività per test statistici
+  significance_level: 0.05
+  
+  # Finestra mobile per correlazioni temporali
+  rolling_window: 7
+
+# Configurazione visualizzazioni
+visualization:
+  # Dimensioni di default per grafici
+  default_figure_size:
+    width: 12
+    height: 8
+  
+  # Colori per piattaforme
+  platform_colors:
+    Instagram: "#E4405F"
+    LinkedIn: "#0077B5"
+    Google_Analytics: "#FF6900"
+    IG: "#E4405F"
+    LI: "#0077B5"
+    GA: "#FF6900"
+  
+  # Stile di default
+  default_style: "whitegrid"
+  
+  # DPI per salvataggio immagini
+  save_dpi: 300
+  
+  # Formati output supportati
+  output_formats:
+    - "png"
+    - "pdf"
+    - "svg"
+    - "html"  # Per grafici interattivi
+
+# Configurazione export
+export:
+  # Directory di default per output
+  default_output_dir: "data/output"
+  
+  # Formati export supportati
+  supported_formats:
+    - "csv"
+    - "xlsx"
+    - "json"
+    - "html"
+  
+  # Includi timestamp nei nomi file
+  include_timestamp: true
+  
+  # Compressione per file grandi
+  compress_large_files: true
+  compress_threshold_mb: 10
+
+# Configurazione interfacce
+interfaces:
+  # CLI
+  cli:
+    prompt: "MarketingAnalytics> "
+    history_file: ".marketing_analytics_history"
+    max_history: 1000
+  
+  # GUI
+  gui:
+    window_title: "Marketing Analytics - Analisi Dati Social Media"
+    default_geometry: "800x700"
+    theme: "clam"
+  
+  # Streamlit
+  streamlit:
+    default_port: 8501
+    page_title: "Marketing Analytics Dashboard"
+    page_icon: "📊"
+    layout: "wide"
+
+# Configurazione logging
+logging:
+  # Livello di default
+  default_level: "INFO"
+  
+  # Directory log
+  log_directory: "logs"
+  
+  # Nome file log
+  log_filename: "marketing_analytics.log"
+  
+  # Formato log
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  
+  # Rotazione log
+  max_file_size_mb: 10
+  backup_count: 5
+
+# Configurazione performance
+performance:
+  # Numero massimo thread per operazioni parallele
+  max_workers: 4
+  
+  # Timeout per operazioni lunghe (secondi)
+  operation_timeout: 300
+  
+  # Chunk size per processamento dati grandi
+  chunk_size: 10000
+  
+  # Cache per risultati
+  enable_cache: true
+  cache_size_mb: 100
+
+# Configurazione API (per integrazioni automatiche)
+api:
+  # Instagram API
+  instagram:
+    enabled: true
+    base_url: "https://graph.instagram.com"
+    version: "v18.0"
+    access_token: null  # Configurare con il proprio token
+    # Per ottenere token: https://developers.facebook.com/docs/instagram-api/getting-started
+  
+  # LinkedIn API
+  linkedin:
+    enabled: true
+    base_url: "https://api.linkedin.com"
+    version: "v2"
+    access_token: null  # Configurare con il proprio token
+    # Per ottenere token: https://docs.microsoft.com/en-us/linkedin/marketing/getting-started
+  
+  # Google Analytics API
+  google_analytics:
+    enabled: true
+    base_url: "https://analyticsdata.googleapis.com"
+    version: "v1beta"
+    property_id: 324165958 # ID proprietà GA4
+    credentials_path: "config/sinuous-moment-466119-g4-1548efb7b908.json"  # Percorso file credenziali JSON
+    # Per configurare: https://developers.google.com/analytics/devguides/reporting/data/v1/quickstart-client-libraries
+
+# Configurazione sicurezza
+security:
+  # Validazione input
+  validate_csv_headers: true
+  max_file_size_mb: 50
+  
+  # Sanitizzazione dati
+  sanitize_text_fields: true
+  remove_html_tags: true
+  
+  # Backup automatico
+  auto_backup: false
+  backup_interval_hours: 24
+
+# Configurazione sviluppo/debug
+development:
+  # Modalità debug
+  debug_mode: false
+  
+  # Test
+  run_tests_on_startup: false
+  test_data_dir: "tests/data"
